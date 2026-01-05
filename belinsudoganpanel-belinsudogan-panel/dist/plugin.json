@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+    "type": "panel",
+    "name": "Belinsu-Dogan-Panel",
+    "id": "belinsudoganpanel-belinsudogan-panel",
+    "info": {
+        "keywords": [
+            "panel"
+        ],
+        "description": "",
+        "author": {
+            "name": "Belinsu dogan panel"
+        },
+        "logos": {
+            "small": "img/logo.svg",
+            "large": "img/logo.svg"
+        },
+        "links": [],
+        "screenshots": [],
+        "version": "%VERSION%",
+        "updated": "%TODAY%"
+    },
+    "dependencies": {
+        "grafanaDependency": ">=11.6.0",
+        "plugins": []
+    },
+    "buildMode": "development"
+}
